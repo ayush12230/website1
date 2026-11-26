@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Steganography</title>
+</head>
+<body>
+
+    <h2>Digital Steganography</h2>
+    <p>Hide a secret word inside an image</p>
+
+    <input type="text" id="secret"
+           placeholder="Enter secret word">
+
+    <button onclick="hideWord()">
+        Hide Word
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+        function hideWord() {
+            let word = document.getElementById("secret").value;
+
+            if (word === "") {
+                alert("Please enter a word");
+                return;
+            }
+
+            document.getElementById("result").innerText =
+                "Demo: Your secret word is: " + word;
+        }
+    </script>
+
+</body>
+</html>
